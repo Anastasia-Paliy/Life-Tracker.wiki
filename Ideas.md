@@ -1,0 +1,1 @@
+* The first brilliant idea
