@@ -1,7 +1,16 @@
-* The first brilliant idea
 * Create automatically repeated tasks (sports, studying, etc.)
 * Create templates (shopping list, work report, etc.)
 * Team usage (cooperative tasks, sending daily reports to teammates, etc.)
 * Attachments to notes and projects (voice notes, pictures, files, etc.)
 * Notes' description field
 * Nested tasks (subtasks)
+* Making something like social media posts: a short story about the event and some photos attached. These posts can be made from tasks
+
+
+  _Example:_ 20.12.2020 18:00 Meeting with my best friend 
+
+   - Pizza
+   - Playing board games
+   - Having fun
+
+      *Photo*
