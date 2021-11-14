@@ -14,3 +14,10 @@
    - Having fun
 
       *Photo*
+
+* Calendar (day, month, year)
+* Search by text
+* Filter by tag
+* Statistics (+ visualization)
+* Good habits board
+* Parse time-management book (citations)
