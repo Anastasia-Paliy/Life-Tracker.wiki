@@ -21,3 +21,4 @@
 * Statistics (+ visualization)
 * Good habits board
 * Parse time-management book (citations)
+Изменение порядка заметок (перетаскивание)
