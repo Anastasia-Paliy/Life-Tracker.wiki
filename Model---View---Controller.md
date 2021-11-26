@@ -1,1 +1,0 @@
-https://ru.wikipedia.org/wiki/Model-View-Controller
