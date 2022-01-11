@@ -16,6 +16,7 @@
       *Photo*
 
 * Calendar (day, month, year)
+* Upload image to use as a background
 * Search by text
 * Filter by tag
 * Statistics (+ visualization)
