@@ -21,5 +21,6 @@
 * Filter by tag
 * Statistics (+ visualization)
 * Good habits board
+* Upload tasks from github/gitlab
 * Parse time-management book (citations)
 Изменение порядка заметок (перетаскивание)
